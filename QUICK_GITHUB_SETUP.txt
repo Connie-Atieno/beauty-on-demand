@@ -1,0 +1,51 @@
+========================================
+BEAUTY ON-DEMAND - QUICK GITHUB SETUP
+========================================
+
+STEP 1: Configure Git
+----------------------
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+
+STEP 2: Navigate to Project
+----------------------------
+cd C:\Users\Admin\beauty-on-demand
+
+STEP 3: Add and Commit Files
+-----------------------------
+git add -A
+git commit -m "Initial commit: Beauty On-Demand platform"
+
+STEP 4: Create GitHub Repository
+---------------------------------
+1. Go to https://github.com/new
+2. Repository name: beauty-on-demand
+3. Description: On-demand beauty services platform
+4. Choose Public or Private
+5. DO NOT check any boxes
+6. Click "Create repository"
+
+STEP 5: Connect and Push
+-------------------------
+git remote add origin https://github.com/YOUR_USERNAME/beauty-on-demand.git
+git branch -M main
+git push -u origin main
+
+STEP 6: Authentication
+-----------------------
+- Username: Your GitHub username
+- Password: Personal Access Token (not password)
+  Create token at: https://github.com/settings/tokens
+  Select scopes: repo and workflow
+
+DONE!
+-----
+Your repository should now be on GitHub!
+
+For detailed instructions, see:
+- FINAL_SETUP.md
+- PUSH_TO_GITHUB.md
+- CREATE_GITHUB_REPO.md
+
+========================================
+
